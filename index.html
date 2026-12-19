@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ali - short-form editing</title>
+<meta name="description" content="Short-form video editing. Long-form footage in, vertical clips out. $10 a clip, sold in batches of ten.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ali - short-form editing">
+<meta property="og:description" content="Long-form footage in, vertical clips out. $10 a clip, sold in batches of ten.">
+<meta property="og:image" content="og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --bg:#0b0b0d;
+    --panel:#141417;
+    --line:#2f2f36;
+    --ink:#f4f4f2;
+    --muted:#9c9ca6;
+    --accent:#c8ff3d;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.5;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:40px 22px 70px}
+  .brand{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+  h1{font-size:clamp(30px,5.2vw,54px);line-height:1.06;letter-spacing:-.02em;margin:26px 0 14px;max-width:16ch}
+  .lede{color:var(--muted);font-size:clamp(15px,1.7vw,18px);max-width:56ch;margin:0}
+  section{margin-top:44px}
+  .label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+  .note{font-size:14px;color:var(--muted);margin:0 0 18px}
+  .grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+  @media(max-width:900px){.grid{grid-template-columns:repeat(3,1fr)}}
+  @media(max-width:560px){.grid{grid-template-columns:repeat(2,1fr);gap:10px}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .card video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#000}
+  .cap{padding:9px 11px;font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;gap:6px}
+  .cap b{color:var(--ink);font-weight:600}
+  .price{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:start;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:26px 0;margin-top:44px}
+  @media(max-width:760px){.price{grid-template-columns:1fr;gap:18px}}
+  .price .big{font-size:clamp(34px,6vw,52px);letter-spacing:-.02em;line-height:1;margin:0}
+  .price .big span{font-size:.4em;color:#b9b9c2;letter-spacing:0;font-weight:400;white-space:nowrap}
+  .price p:not(.big){margin:10px 0 0;color:var(--muted);font-size:15px;max-width:40ch}
+  .price .big{margin:0}
+  ul{margin:0;padding:0;list-style:none}
+  li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;display:flex;gap:10px}
+  li:last-child{border-bottom:0}
+  li:before{content:"";flex:0 0 auto;width:6px;height:6px;border-radius:50%;background:var(--accent);margin-top:8px}
+  .contact{margin-top:40px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+  a.btn{display:inline-block;background:var(--accent);color:#0b0b0d;text-decoration:none;font-weight:650;padding:13px 20px;border-radius:10px;font-size:15px}
+  a.btn:hover{filter:brightness(1.06)}
+  .small{color:var(--muted);font-size:14px}
+  footer{margin-top:52px;color:#5f5f6a;font-size:12.5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><span class="dot"></span>Ali &middot; short-form editing</div>
+
+  <h1>Long-form in. Vertical clips out.</h1>
+  <p class="lede">I cut 15 to 60 second verticals from your long footage: the hook in the first second, burned captions, tight pacing, 9:16 for Shorts, Reels and TikTok.</p>
+
+  <section>
+    <div class="label">Recent work</div>
+    <p class="note">Commercial reels cut for local businesses.</p>
+    <div class="grid">
+      <div class="card">
+        <video src="restaurant.mp4" poster="restaurant.jpg" muted loop playsinline preload="metadata"></video>
+        <div class="cap"><b>Restaurant</b><span>22s</span></div>
+      </div>
+      <div class="card">
+        <video src="clothing.mp4" poster="clothing.jpg" muted loop playsinline preload="metadata"></video>
+        <div class="cap"><b>Clothing store</b><span>22s</span></div>
+      </div>
+      <div class="card">
+        <video src="dental.mp4" poster="dental.jpg" muted loop playsinline preload="metadata"></video>
+        <div class="cap"><b>Dental clinic</b><span>22s</span></div>
+      </div>
+      <div class="card">
+        <video src="gym.mp4" poster="gym.jpg" muted loop playsinline preload="metadata"></video>
+        <div class="cap"><b>Gym</b><span>22s</span></div>
+      </div>
+      <div class="card">
+        <video src="barber.mp4" poster="barber.jpg" muted loop playsinline preload="metadata"></video>
+        <div class="cap"><b>Barber</b><span>22s</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="price">
+    <div>
+      <p class="big">$10 <span>/ clip</span></p>
+      <p>Sold in batches of ten, so $100 a batch. Invoiced, paid by Wise or bank transfer.</p>
+      <p>Send one raw file first and I will cut a clip so you can judge the edit before any batch is agreed.</p>
+    </div>
+    <ul>
+      <li>Hook in the first second, burned captions, clean sound</li>
+      <li>9:16 for Shorts, Reels and TikTok, MP4 delivered</li>
+      <li>Two rounds of revisions on every batch</li>
+      <li>First clip back inside a day of getting the footage</li>
+    </ul>
+  </div>
+
+  <div class="contact">
+    <a class="btn" href="https://www.reddit.com/user/ali_clips">Message me on Reddit</a>
+    <span class="small">u/ali_clips</span>
+  </div>
+
+  <footer>Ali &middot; short-form editing</footer>
+</div>
+
+<script>
+  // Play only the clips on screen, so the page stays light on a phone.
+  const vids = document.querySelectorAll('.card video');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        const v = e.target;
+        if (e.isIntersecting) { v.play().catch(() => {}); }
+        else { v.pause(); }
+      });
+    }, { threshold: 0.35 });
+    vids.forEach((v) => io.observe(v));
+  }
+</script>
+</body>
+</html>
