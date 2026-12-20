@@ -1,146 +1,160 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ali - short-form editing</title>
-<meta name="description" content="Short-form video editing. Long-form footage in, vertical clips out. $10 a clip, sold in batches of ten.">
+<title>علي مصطفى — مونتير ريلز وشورتس | Ali Mostafa</title>
+<meta name="description" content="مونتاج ريلز وشورتس، سبتايتل عربي وإنجليزي، تصميم بوستات وقوائم أسعار، وتعليق صوتي عربي. ريل أو شورت 100 جنيه، تلات ريلز 250 جنيه. الجيزة، مصر.">
+<meta name="theme-color" content="#0c0c0e">
+<link rel="canonical" href="https://aliclips-eg.github.io/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Ali - short-form editing">
-<meta property="og:description" content="Long-form footage in, vertical clips out. $10 a clip, sold in batches of ten.">
+<meta property="og:site_name" content="علي مصطفى — مونتير ومصمم">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:url" content="https://aliclips-eg.github.io/">
+<meta property="og:title" content="علي مصطفى — مونتير ريلز وشورتس | Ali Mostafa">
+<meta property="og:description" content="مونتاج ريلز وشورتس، سبتايتل عربي وإنجليزي، تصميم، وتعليق صوتي عربي. ريل 100 جنيه، تلات ريلز 250 جنيه. تجربة مجانية بدقيقة من فوتيجك.">
 <meta property="og:image" content="https://aliclips-eg.github.io/og.jpg">
+<meta property="og:image:secure_url" content="https://aliclips-eg.github.io/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="علي مصطفى، مونتير ومصمم من الجيزة">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="علي مصطفى — مونتير ريلز وشورتس">
+<meta name="twitter:description" content="مونتاج ريلز وشورتس، سبتايتل، تصميم، وتعليق صوتي عربي. من 100 جنيه.">
+<meta name="twitter:image" content="https://aliclips-eg.github.io/og.jpg">
 <style>
   :root{
-    --bg:#0b0b0d;
-    --panel:#141417;
-    --line:#2f2f36;
-    --ink:#f4f4f2;
-    --muted:#9c9ca6;
+    --bg:#0c0c0e;
+    --panel:#15151a;
+    --line:#2b2b33;
+    --ink:#f5f5f2;
+    --muted:#a2a2ad;
     --accent:#c8ff3d;
   }
   *{box-sizing:border-box}
-  html,body{margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
   body{
+    margin:0;
     background:var(--bg);
     color:var(--ink);
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+    font-family:system-ui,-apple-system,"Segoe UI",Tahoma,"Noto Sans Arabic","Helvetica Neue",Arial,sans-serif;
+    line-height:1.6;
     -webkit-font-smoothing:antialiased;
-    line-height:1.5;
   }
-  .wrap{max-width:1080px;margin:0 auto;padding:40px 22px 70px}
-  .brand{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-  .dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}
-  h1{font-size:clamp(30px,5.2vw,54px);line-height:1.06;letter-spacing:-.02em;margin:26px 0 14px;max-width:16ch}
-  .lede{color:var(--muted);font-size:clamp(15px,1.7vw,18px);max-width:56ch;margin:0}
-  section{margin-top:44px}
-  .label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
-  .note{font-size:14px;color:var(--muted);margin:0 0 18px}
-  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-  @media(max-width:900px){.grid{grid-template-columns:repeat(3,1fr)}}
-  @media(max-width:560px){.grid{grid-template-columns:repeat(2,1fr);gap:10px}}
-  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-  .card video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#000}
-  .cap{padding:9px 11px;font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;gap:6px}
-  .cap b{color:var(--ink);font-weight:600}
-  .price{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:start;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:26px 0;margin-top:44px}
-  @media(max-width:760px){.price{grid-template-columns:1fr;gap:18px}}
-  .price .big{font-size:clamp(34px,6vw,52px);letter-spacing:-.02em;line-height:1;margin:0}
-  .price .big span{font-size:.4em;color:#b9b9c2;letter-spacing:0;font-weight:400;white-space:nowrap}
-  .price p:not(.big){margin:10px 0 0;color:var(--muted);font-size:15px;max-width:40ch}
-  .price .big{margin:0}
-  ul{margin:0;padding:0;list-style:none}
-  li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;display:flex;gap:10px}
-  li:last-child{border-bottom:0}
-  li:before{content:"";flex:0 0 auto;width:6px;height:6px;border-radius:50%;background:var(--accent);margin-top:8px}
-  .contact{margin-top:40px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
-  a.btn{display:inline-block;background:var(--accent);color:#0b0b0d;text-decoration:none;font-weight:650;padding:13px 20px;border-radius:10px;font-size:15px}
-  a.btn:hover{filter:brightness(1.06)}
-  .small{color:var(--muted);font-size:14px}
-  footer{margin-top:52px;color:#5f5f6a;font-size:12.5px}
+  .wrap{max-width:820px;margin:0 auto;padding:34px 20px 60px}
+  header{border-bottom:1px solid var(--line);padding-bottom:26px}
+  .name{font-size:15px;letter-spacing:.02em;color:var(--muted);margin:0 0 18px}
+  .name b{color:var(--ink);font-weight:600}
+  h1{font-size:clamp(28px,7vw,44px);line-height:1.2;margin:0 0 10px;letter-spacing:-.01em}
+  .role{font-size:clamp(17px,3.6vw,22px);margin:0;color:var(--ink)}
+  .role span{color:var(--muted)}
+  .loc{font-size:15px;color:var(--muted);margin:8px 0 0}
+  .lede{color:var(--muted);font-size:16px;margin:20px 0 0;max-width:52ch}
+  h2{font-size:clamp(19px,4vw,24px);margin:0 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--muted);font-size:14.5px;margin:0 0 16px}
+  section{margin-top:38px}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:560px;margin-inline-end:auto}
+  .videos figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .videos video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#000}
+  figcaption{padding:9px 12px;font-size:13px;color:var(--muted)}
+  figcaption b{color:var(--ink);font-weight:600}
+  ul.prices{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+  ul.prices li{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:13px 2px;border-bottom:1px solid var(--line);font-size:15.5px}
+  ul.prices .p{color:var(--ink);font-weight:600;white-space:nowrap;direction:rtl}
+  ul.prices .p em{color:var(--muted);font-weight:400;font-style:normal;font-size:13.5px}
+  .fine{color:var(--muted);font-size:14px;margin:14px 0 0}
+  .offer{margin-top:34px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 20px 22px}
+  .offer p{margin:0;font-size:16px}
+  .offer .big{font-size:clamp(18px,4vw,21px);font-weight:600;margin-bottom:8px}
+  .offer .big i{font-style:normal;color:var(--accent)}
+  .contact{margin-top:30px;border-top:1px solid var(--line);padding-top:24px}
+  .contact .k{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+  .contact p{margin:0;font-size:18px}
+  .en{direction:ltr;text-align:left;margin-top:46px;border-top:1px solid var(--line);padding-top:30px}
+  .en h2{font-size:20px}
+  .en p{color:var(--muted);font-size:15px;margin:0 0 12px;max-width:56ch}
+  .en ul{list-style:none;margin:0 0 16px;padding:0;border-top:1px solid var(--line)}
+  .en ul li{display:flex;justify-content:space-between;gap:14px;padding:10px 2px;border-bottom:1px solid var(--line);font-size:15px;color:var(--ink)}
+  .en ul li span:last-child{color:var(--muted);white-space:nowrap}
+  .en .say{color:var(--ink)}
+  footer{margin-top:34px;color:var(--muted);font-size:13px}
+  @media (max-width:520px){
+    .wrap{padding:26px 16px 48px}
+    .videos{gap:9px}
+    figcaption{padding:8px 10px;font-size:12px}
+    ul.prices li{font-size:15px}
+  }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="brand"><span class="dot"></span>Ali &middot; short-form editing</div>
 
-  <h1>Long-form in. Vertical clips out.</h1>
-  <p class="lede">I cut 15 to 60 second verticals from your long footage: the hook in the first second, burned captions, tight pacing, 9:16 for Shorts, Reels and TikTok.</p>
+  <header>
+    <p class="name"><b>علي مصطفى</b> · مونتير ومصمم</p>
+    <h1>مونتير ريلز وشورتس</h1>
+    <p class="loc">الجيزة، مصر</p>
+    <p class="lede">أقطّع الفيديو الطويل لريلز وشورتس عمودية: الهوك في أول ثانية، سبتايتل محروق على الفيديو، إيقاع سريع، ومقاس 9:16 جاهز للنشر.</p>
+  </header>
 
-  <section>
-    <div class="label">Recent work</div>
-    <p class="note">Podcast and talking-head cuts first, then commercial reels for local businesses.</p>
-    <div class="grid">
-      <div class="card">
-        <video src="podcast.mp4" poster="podcast.jpg" muted loop playsinline preload="metadata"></video>
-        <div class="cap"><b>Podcast</b><span>19s</span></div>
-      </div>
-      <div class="card">
-        <video src="talkinghead.mp4" poster="talkinghead.jpg" muted loop playsinline preload="metadata"></video>
-        <div class="cap"><b>Talking head</b><span>25s</span></div>
-      </div>
-      <div class="card">
-        <video src="restaurant.mp4" poster="restaurant.jpg" muted loop playsinline preload="metadata"></video>
-        <div class="cap"><b>Restaurant</b><span>22s</span></div>
-      </div>
-      <div class="card">
-        <video src="clothing.mp4" poster="clothing.jpg" muted loop playsinline preload="metadata"></video>
-        <div class="cap"><b>Clothing store</b><span>22s</span></div>
-      </div>
-      <div class="card">
-        <video src="dental.mp4" poster="dental.jpg" muted loop playsinline preload="metadata"></video>
-        <div class="cap"><b>Dental clinic</b><span>22s</span></div>
-      </div>
-      <div class="card">
-        <video src="gym.mp4" poster="gym.jpg" muted loop playsinline preload="metadata"></video>
-        <div class="cap"><b>Gym</b><span>22s</span></div>
-      </div>
-      <div class="card">
-        <video src="barber.mp4" poster="barber.jpg" muted loop playsinline preload="metadata"></video>
-        <div class="cap"><b>Barber</b><span>22s</span></div>
-      </div>
-      <div class="card">
-        <video src="cafe.mp4" poster="cafe.jpg" muted loop playsinline preload="metadata"></video>
-        <div class="cap"><b>Cafe</b><span>13s</span></div>
-      </div>
+  <section id="work">
+    <h2>نماذج من الشغل</h2>
+    <p class="sub">فيديو بودكاست وفيديو توكينج هيد، من المونتاج للتصدير النهائي.</p>
+    <div class="videos">
+      <figure>
+        <video controls playsinline preload="none" poster="podcast.jpg" width="540" height="960">
+          <source src="podcast.mp4" type="video/mp4">
+        </video>
+        <figcaption><b>بودكاست</b> · 19 ثانية</figcaption>
+      </figure>
+      <figure>
+        <video controls playsinline preload="none" poster="talkinghead.jpg" width="540" height="960">
+          <source src="talkinghead.mp4" type="video/mp4">
+        </video>
+        <figcaption><b>توكينج هيد</b> · 25 ثانية</figcaption>
+      </figure>
     </div>
   </section>
 
-  <div class="price">
-    <div>
-      <p class="big">$10 <span>/ clip</span></p>
-      <p>Sold in batches of ten, so $100 a batch. Invoiced, paid by Wise or bank transfer.</p>
-      <p>Send one raw file first and I will cut a clip so you can judge the edit before any batch is agreed.</p>
-    </div>
-    <ul>
-      <li>Hook in the first second, burned captions, clean sound</li>
-      <li>9:16 for Shorts, Reels and TikTok, MP4 delivered</li>
-      <li>Two rounds of revisions on every batch</li>
-      <li>First clip back inside a day of getting the footage</li>
+  <section id="prices">
+    <h2>الأسعار</h2>
+    <p class="sub">الأسعار بالجنيه المصري.</p>
+    <ul class="prices">
+      <li><span>ريل أو شورت</span><span class="p">100 جنيه</span></li>
+      <li><span>تلات ريلز</span><span class="p">250 جنيه</span></li>
+      <li><span>سبتايتل عربي أو إنجليزي</span><span class="p">100 جنيه <em>/ 10 دقايق</em></span></li>
+      <li><span>تصميم بوست أو قائمة أسعار</span><span class="p">100 جنيه</span></li>
+      <li><span>تعليق صوتي عربي</span><span class="p">100 جنيه <em>/ دقيقة نهائية</em></span></li>
     </ul>
+    <p class="fine">التعليق الصوتي بيتعمل بموديلات صوت عربية حديثة، مش تسجيل لصوتي.</p>
+  </section>
+
+  <div class="offer">
+    <p class="big">جرّب قبل ما تدفع: <i>دقيقة واحدة مجانًا</i></p>
+    <p>ابعتلي دقيقة من الفوتيج بتاعك، وأنا أقطّعها لك مجانًا. تشوف الشغل بعينك، وبعدها تقرر.</p>
   </div>
 
   <div class="contact">
-    <a class="btn" href="mailto:ali.mostafa07@proton.me">Email me</a>
-    <span class="small">ali.mostafa07@proton.me</span>
+    <p class="k">للتواصل</p>
+    <p>ابعتلي رسالة من هنا، وأرد عليك في نفس اليوم.</p>
   </div>
 
-  <footer>Ali &middot; short-form editing</footer>
-</div>
+  <section class="en" lang="en">
+    <h2>Ali Mostafa — Reels &amp; Shorts editor</h2>
+    <p>Giza, Egypt. I cut long footage into vertical reels and shorts: hook in the first second, burned-in captions, tight pacing, 9:16 MP4 ready to post.</p>
+    <ul>
+      <li><span>Reel or short</span><span>100 EGP</span></li>
+      <li><span>Three reels</span><span>250 EGP</span></li>
+      <li><span>Arabic or English subtitles</span><span>100 EGP per 10 minutes</span></li>
+      <li><span>Social post or price-list design</span><span>100 EGP</span></li>
+      <li><span>Arabic voiceover</span><span>100 EGP per finished minute</span></li>
+    </ul>
+    <p class="say">One free one-minute test cut from your own footage, so you can judge the edit before you pay.</p>
+    <p>Arabic voiceover is made with modern Arabic voice models, not recorded in my own voice.</p>
+    <p class="say">Message me here and I will reply the same day.</p>
+  </section>
 
-<script>
-  // Play only the clips on screen, so the page stays light on a phone.
-  const vids = document.querySelectorAll('.card video');
-  if ('IntersectionObserver' in window) {
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((e) => {
-        const v = e.target;
-        if (e.isIntersecting) { v.play().catch(() => {}); }
-        else { v.pause(); }
-      });
-    }, { threshold: 0.35 });
-    vids.forEach((v) => io.observe(v));
-  }
-</script>
+  <footer>علي مصطفى · مونتير ومصمم · الجيزة، مصر</footer>
+</div>
 </body>
 </html>
