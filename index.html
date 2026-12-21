@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>علي مصطفى — مونتير ريلز وشورتس | Ali Mostafa</title>
-<meta name="description" content="مونتاج ريلز وشورتس، سبتايتل عربي وإنجليزي، تصميم بوستات وقوائم أسعار، وتعليق صوتي عربي. ريل أو شورت 100 جنيه، تلات ريلز 250 جنيه. الجيزة، مصر.">
+<meta name="description" content="مونتاج ريلز وشورتس، سبتايتل عربي وإنجليزي، تصميم بوستات وقوائم أسعار، وتعليق صوتي عربي. 100 جنيه للريل في مصر، و10 دولار للكليب بره مصر. الجيزة، مصر.">
 <meta name="theme-color" content="#0c0c0e">
 <link rel="canonical" href="https://aliclips-eg.github.io/">
 <meta property="og:type" content="website">
@@ -12,7 +12,7 @@
 <meta property="og:locale" content="ar_EG">
 <meta property="og:url" content="https://aliclips-eg.github.io/">
 <meta property="og:title" content="علي مصطفى — مونتير ريلز وشورتس | Ali Mostafa">
-<meta property="og:description" content="مونتاج ريلز وشورتس، سبتايتل عربي وإنجليزي، تصميم، وتعليق صوتي عربي. تبدأ من 100 جنيه للريل. تجربة مجانية بدقيقة من فوتيجك.">
+<meta property="og:description" content="مونتاج ريلز وشورتس، سبتايتل عربي وإنجليزي، تصميم، وتعليق صوتي عربي. 100 جنيه للريل في مصر، و10 دولار للكليب للعملاء الدوليين.">
 <meta property="og:image" content="https://aliclips-eg.github.io/og.jpg">
 <meta property="og:image:secure_url" content="https://aliclips-eg.github.io/og.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -21,7 +21,7 @@
 <meta property="og:image:alt" content="علي مصطفى، مونتير ريلز وشورتس، الجيزة، مصر">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="علي مصطفى — مونتير ريلز وشورتس">
-<meta name="twitter:description" content="مونتاج ريلز وشورتس، سبتايتل، تصميم، وتعليق صوتي عربي. من 100 جنيه.">
+<meta name="twitter:description" content="مونتاج ريلز وشورتس وسبتايتل وتعليق صوتي عربي. 100 جنيه للريل في مصر، 10 دولار للكليب بره مصر.">
 <meta name="twitter:image" content="https://aliclips-eg.github.io/og.jpg">
 <style>
   :root{
@@ -57,15 +57,16 @@
   .videos video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#000}
   figcaption{padding:9px 12px;font-size:13px;color:var(--muted)}
   figcaption b{color:var(--ink);font-weight:600}
-  ul.prices{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-  ul.prices li{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:13px 2px;border-bottom:1px solid var(--line);font-size:15.5px}
-  ul.prices .p{color:var(--ink);font-weight:600;white-space:nowrap}
-  ul.prices .p em{color:var(--muted);font-weight:400;font-style:normal;font-size:13.5px}
-  .fine{color:var(--muted);font-size:14px;margin:14px 0 0}
-  .offer{margin-top:34px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 20px 22px}
-  .offer p{margin:0;font-size:16px}
-  .offer .big{font-size:clamp(18px,4vw,21px);font-weight:600;margin-bottom:8px}
-  .offer .big i{font-style:normal;color:var(--accent)}
+  .pgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+  .pcard{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 16px 8px}
+  .glabel{margin:0 0 10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .glabel span{color:var(--accent);font-weight:700;letter-spacing:.06em}
+  .pcard ul{list-style:none;margin:0;padding:0}
+  .pcard li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:11px 0;border-top:1px solid var(--line);font-size:15px}
+  .pcard li .p{color:var(--ink);font-weight:600;white-space:nowrap}
+  .pcard li .p em{color:var(--muted);font-weight:400;font-style:normal;font-size:13px;display:block;text-align:end}
+  .terms{margin:16px 0 0;color:var(--muted);font-size:14.5px}
+  .terms.en{direction:ltr;text-align:left;margin-top:6px}
   .contact{margin-top:30px;border-top:1px solid var(--line);padding-top:24px}
   .contact .k{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
   .contact p{margin:0 0 6px;font-size:17px}
@@ -75,16 +76,14 @@
   .en{direction:ltr;text-align:left;margin-top:46px;border-top:1px solid var(--line);padding-top:30px}
   .en h2{font-size:20px}
   .en p{color:var(--muted);font-size:15px;margin:0 0 12px;max-width:56ch}
-  .en ul{list-style:none;margin:0 0 16px;padding:0;border-top:1px solid var(--line)}
-  .en ul li{display:flex;justify-content:space-between;gap:14px;padding:10px 2px;border-bottom:1px solid var(--line);font-size:15px;color:var(--ink)}
-  .en ul li span:last-child{color:var(--muted);white-space:nowrap}
   .en .say{color:var(--ink)}
   footer{margin-top:34px;color:var(--muted);font-size:13px}
+  @media (max-width:700px){.pgrid{grid-template-columns:1fr}}
   @media (max-width:520px){
     .wrap{padding:26px 16px 48px}
     .videos{gap:9px}
     figcaption{padding:8px 10px;font-size:12px}
-    ul.prices li{font-size:15px}
+    .pcard{padding:14px 14px 6px}
   }
 </style>
 </head>
@@ -155,21 +154,35 @@
 
   <section id="prices">
     <h2>الأسعار</h2>
-    <p class="sub">الأسعار بالجنيه المصري.</p>
-    <ul class="prices">
-      <li><span>ريل أو شورت</span><span class="p">100 جنيه</span></li>
-      <li><span>تلات ريلز</span><span class="p">250 جنيه</span></li>
-      <li><span>سبتايتل عربي أو إنجليزي</span><span class="p">100 جنيه <em>/ 10 دقايق</em></span></li>
-      <li><span>تصميم بوست أو قائمة أسعار</span><span class="p">100 جنيه</span></li>
-      <li><span>تعليق صوتي عربي</span><span class="p">100 جنيه <em>/ دقيقة نهائية</em></span></li>
-    </ul>
-    <p class="fine">التعليق الصوتي بيتعمل بموديلات صوت عربية حديثة، مش تسجيل لصوتي.</p>
-  </section>
+    <p class="sub">سعرين واضحين: جنيه مصري لو العميل في مصر، ودولار لو بره مصر.</p>
 
-  <div class="offer">
-    <p class="big">جرّب قبل ما تدفع: <i>دقيقة واحدة مجانًا</i></p>
-    <p>ابعتلي دقيقة من الفوتيج بتاعك، وأنا أقطّعها لك مجانًا. تشوف الشغل بعينك، وبعدها تقرر.</p>
-  </div>
+    <div class="pgrid">
+      <div class="pcard">
+        <p class="glabel">لعملاء مصر <span>EGP</span></p>
+        <ul>
+          <li><span>ريل أو شورت</span><span class="p">100 جنيه</span></li>
+          <li><span>تلات ريلز</span><span class="p">250 جنيه</span></li>
+          <li><span>سبتايتل عربي أو إنجليزي لحد 10 دقايق</span><span class="p">100 جنيه</span></li>
+          <li><span>تصميم بوست أو قائمة أسعار</span><span class="p">100 جنيه</span></li>
+          <li><span>تعليق صوتي عربي</span><span class="p">100 جنيه <em>للدقيقة النهائية</em></span></li>
+        </ul>
+      </div>
+
+      <div class="pcard" lang="en" dir="ltr">
+        <p class="glabel">International clients <span>USD</span></p>
+        <ul>
+          <li><span>Reel or short edit</span><span class="p">10 USD <em>per clip</em></span></li>
+          <li><span>Ten-clip batch</span><span class="p">100 USD</span></li>
+          <li><span>Arabic voiceover</span><span class="p">10 USD <em>per finished minute</em></span></li>
+          <li><span>Dubbing with burned-in subtitles</span><span class="p">15 USD <em>per finished minute</em></span></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="terms">جولة تعديلات واحدة مشمولة في السعر. والتجربة المجانية دقيقة واحدة من فوتيجك، لو طلبتها.</p>
+    <p class="terms en" lang="en">One revision round included in the price. One free test cut of up to one minute from your own footage, available on request.</p>
+    <p class="terms">التعليق الصوتي بيتعمل بموديلات صوت عربية حديثة، مش تسجيل لصوتي.</p>
+  </section>
 
   <div class="contact">
     <p class="k">للتواصل</p>
@@ -180,14 +193,7 @@
   <section class="en" lang="en">
     <h2>Ali Mostafa — Reels &amp; Shorts editor</h2>
     <p>Giza, Egypt. I cut long footage into vertical reels and shorts: hook in the first second, burned-in captions, tight pacing, 9:16 MP4 ready to post.</p>
-    <ul>
-      <li><span>Reel or short</span><span>100 EGP</span></li>
-      <li><span>Three reels</span><span>250 EGP</span></li>
-      <li><span>Arabic or English subtitles</span><span>100 EGP per 10 minutes</span></li>
-      <li><span>Social post or price-list design</span><span>100 EGP</span></li>
-      <li><span>Arabic voiceover</span><span>100 EGP per finished minute</span></li>
-    </ul>
-    <p class="say">One free one-minute test cut from your own footage, so you can judge the edit before you pay.</p>
+    <p>The USD list above is for clients outside Egypt. Clients in Egypt pay the EGP list.</p>
     <p>Arabic voiceover is made with modern Arabic voice models, not recorded in my own voice.</p>
     <p class="say">Email <a class="mail" href="mailto:ali.mostafa07@proton.me">ali.mostafa07@proton.me</a> or message me on Facebook, and I will reply the same day.</p>
   </section>
